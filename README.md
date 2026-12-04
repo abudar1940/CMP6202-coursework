@@ -16,3 +16,6 @@ This stores a variant of the written report document for the code. Certain eleme
 
 # /src:
 This stores the code as raw .py files. Can be used in a similar manner to the files stored in /notebooks, being able to be uploaded to Google Colab then executed.
+
+# Reference (for dataset)
+Yadav, K. (2024). World happiness report. [online] Kaggle.com. Available at: https://www.kaggle.com/datasets/khushikyad001/world-happiness-report [Accessed 3 Dec. 2026].
